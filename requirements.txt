@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-multipart
+spacy
+pdfminer.six
+sentence-transformers
+langchain
+streamlit
+pydantic
+requests
